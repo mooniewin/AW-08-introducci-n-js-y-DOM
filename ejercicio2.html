@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prácticas JS - Ejercicio 2</title>
+
+    <script>
+
+        function cambiarColor() {
+            
+            const elementos = document.getElementsByClassName('nota');
+
+            for (var i = 0; i < elementos.length; i++) {
+                elementos[i].style.color = 'blueviolet';
+            }
+
+        }
+
+    </script>
+
+</head>
+<body>
+    <h1>Ejercicio 2: Cambiar color de varios elementos</h1>
+    <br><a href="index.html">Volver al menú</a>
+<!-- 
+    🎯 Objetivo:
+    Usar document.getElementsByClassName() para aplicar un estilo a múltiples elementos.
+    💡 Enunciado:
+    Crea tres párrafos con la clase "nota". 
+    Al hacer clic en un botón, todos deben cambiar de color de texto a uno de tu preferencia. 
+-->
+    <p class="nota">holi</p>
+    <p class="nota">holii</p>
+    <p class="nota">holiii</p>
+    <input type="button" value="Cambiar color de texto" onclick="cambiarColor()">
+
+</body>
+</html>

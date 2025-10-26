@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prácticas JS - Ejercicio 3</title>
+    <br>
+    <br><a href="index.html">Volver al menú</a>
+
+    <script>
+
+        function mostrarOcultar(){
+            const img = document.querySelector('#imagen');
+            const btn = document.querySelector('#boton');
+
+            // display == none , la muestra 
+            if(img.style.display == 'none'){
+                img.style.display = 'block';
+                btn.value = 'bye';
+            }else{ //si la imagen se meustra, la oculta
+                img.style.display = 'none';
+                btn.value = 'holi';
+            }
+        }
+
+    </script>
+
+</head>
+<body>
+    <h1>Ejercicio 3: Mostrar y ocultar imagen</h1>
+<!-- 
+    🎯 Objetivo:
+    Usar document.querySelector() para mostrar u ocultar una imagen.
+    💡 Enunciado:
+    Crea una imagen y un botón. Al hacer clic, si la imagen está visible,
+    debe ocultarse; si está oculta, debe mostrarse. 
+-->
+    <img id="imagen" src="images/asta.jpg" alt="asta">
+    <br>
+    <input id="boton" type="button" value="bye" onclick="mostrarOcultar()">
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practicas JS - Ejercicio 1</title>
+
+    <script>
+        function cambiarH1() {
+            document.getElementById('t1').innerHTML = "holi";
+        }
+
+        function cambiarH2() {
+            document.getElementById('t2').innerHTML = "holii";
+        }
+
+        function cambiarH3() {
+            document.getElementById('t3').innerHTML = "holiii";
+        }
+
+        function cambiarH4() {
+            document.getElementById('t4').innerHTML = "holiiii";
+        }
+
+        function cambiarH5() {
+            document.getElementById('t5').innerHTML = "holiiiii";
+        }
+
+        function cambiarH6() {
+            document.getElementById('t6').innerHTML = "holiiiiiii";
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <h1>Ejercicio 1: Cambiar el texto de un encabezado</h1>
+    <br><a href="index.html">Volver al inicio</a>
+<!-- 
+    🎯 Objetivo: Usar document.getElementById() para cambiar el texto de un elemento.
+    
+    💡 Enunciado:
+    Crea un encabezado h1-h6 con el texto “Página original” y un botón que, 
+    al hacer clic, cambie el texto a uno de tu preferencia. 
+-->
+
+    <h1 id="t1">Página original</h1>
+    <input type="button" value="Cambiar h1" onclick="cambiarH1()">
+
+    <h2 id="t2">Página original</h2>
+    <input type="button" value="Cambiar h2" onclick="cambiarH2()">
+
+    <h3 id="t3">Página original</h3>
+    <input type="button" value="Cambiar h3" onclick="cambiarH3()">
+
+    <h4 id="t4">Página original</h4>
+    <input type="button" value="Cambiar h4" onclick="cambiarH4()">
+
+    <h5 id="t5">Página original</h5>
+    <input type="button" value="Cambiar h5" onclick="cambiarH5()">
+
+    <h6 id="t6">Página original</h6>
+    <input type="button" value="Cambiar h6" onclick="cambiarH6()">
+
+</body>
+
+</html>

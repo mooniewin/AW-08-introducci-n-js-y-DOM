@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prácticas JS - Ejercicio 4</title>
+
+    <script>
+        function cambiarFondo(){
+            const secciones = document.querySelectorAll('section');
+
+            // para recorrer cada elemento sec de la lista
+            secciones.forEach(sec => {
+                sec.style.backgroundColor = 'lightpink'
+            });
+        }
+    </script>
+
+</head>
+<body>
+    <h1>Ejercicio 4: Cambiar el fondo de varias secciones</h1>
+    <br><a href="index.html">Volver al menú</a> <br>
+<!-- 
+    🎯 Objetivo:
+    Usar document.querySelectorAll() para aplicar un fondo a todos los elementos <section>.
+    💡 Enunciado:
+    Crea tres secciones <section> y un botón que cambie el color de fondo de todas a uno de tu preferecia. -->
+
+    <section> Sección 1</section> <br>
+    <section> Sección 2</section> <br>
+    <section> Sección 3</section> <br>
+    <input type="button" value="Cambiar fondo" onclick="cambiarFondo()">
+
+</body>
+</html>
